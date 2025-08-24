@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
   Form,
+  Link,
   useActionData,
   useLoaderData,
   useNavigation,
@@ -96,7 +97,7 @@ export default function TodosPage() {
 
   return (
     <div className="min-h-screen flex items-center justify-center ">
-      <div className="bg-gray-100 p-8 rounded-2xl shadow-lg w-full max-w-lg">
+      <div className="bg-gray-50 p-8 rounded-2xl shadow-lg w-full max-w-lg">
         <h1 className="text-2xl font-bold mb-6 text-center text-gray-700">
           My Todos
         </h1>
@@ -168,6 +169,10 @@ export default function TodosPage() {
         {/* Footer Info */}
         <div className="mt-6 text-center text-sm text-gray-500">
           {todos.filter((t) => !t.completed).length} items left · Keep going 🚀
+          <blockquote className="mt-3 italic">
+            "Doing what you love is the cornerstone of having abundance in your
+            life". --Wayne Dyer
+          </blockquote>
         </div>
       </div>
     </div>
